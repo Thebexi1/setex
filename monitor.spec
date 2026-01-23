@@ -5,7 +5,7 @@ a = Analysis(
     ['monitor.pyw'],
     pathex=[],
     binaries=[],
-    datas=[('token.json', '.')],
+    datas=[],
     hiddenimports=[],
     hookspath=[],
     hooksconfig={},
